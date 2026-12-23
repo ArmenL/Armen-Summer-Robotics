@@ -32,7 +32,7 @@
 
 |Part|Encoder Signal|Level Shifter Channel|Pico Pin|
 |---|---|---|---|
-|Left A|ELA|1|GP21|
-|Left B|ELB|2|GP22|
-|Right A|ERA|3|GP27|
-|Right B|ERB|4|GP28|
+|Left A|ELA|4|GP21|
+|Left B|ELB|3|GP22|
+|Right A|ERA|2|GP27|
+|Right B|ERB|1|GP28|
